@@ -34,10 +34,12 @@ This application enables users to interact with a SQLite database by typing ques
    - The results are displayed back to the user in a readable format.
 
 
-**🗂️ Database**
-Database Type: SQLite3
-Data Stored: Student-related information
-Usage: Queried dynamically based on LLM-generated SQL
+## 🗂️ Database
+- **Database Type:** SQLite3  
+- **Data Stored:** Student-related information  
+- **Usage:** Queried dynamically based on LLM-generated SQL  
+- **Advantages:** Lightweight, fast, easy to set up and maintain  
+
 
 ![Live App Screenshot]<img width="1868" height="972" alt="image" src="https://github.com/user-attachments/assets/641350a9-0e50-43e1-82b8-611b5a62521d" />
 
