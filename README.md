@@ -16,17 +16,23 @@ This application enables users to interact with a SQLite database by typing ques
 | Environment | .env |
 
 
-**⚙️ Workflow**
-User Input
-The user enters a question in natural language via the Streamlit UI.
-Prompt to LLM
-The input question is combined with a predefined prompt and sent to the Gemini LLM.
-SQL Generation
-The LLM generates a valid SQL query based on the database schema.
-Query Execution
-The generated SQL query is executed on the SQLite3 database containing student data.
-Result Display
-The fetched results are displayed back to the user in a readable format.
+## ⚙️ Workflow
+
+1. **User Input**  
+   - The user enters a question in natural language via the Streamlit UI.
+
+2. **Prompt to LLM**  
+   - The input question is combined with a predefined prompt and sent to the Gemini LLM.
+
+3. **SQL Generation**  
+   - The LLM generates a valid SQL query based on the database schema.
+
+4. **Query Execution**  
+   - The generated SQL query is executed on the SQLite3 database containing student data.
+
+5. **Result Display**  
+   - The results are displayed back to the user in a readable format.
+
 
 **🗂️ Database**
 Database Type: SQLite3
@@ -35,8 +41,11 @@ Usage: Queried dynamically based on LLM-generated SQL
 
 ![Live App Screenshot]<img width="1868" height="972" alt="image" src="https://github.com/user-attachments/assets/641350a9-0e50-43e1-82b8-611b5a62521d" />
 
-**✅ Features**
-Natural language to SQL conversion
-Interactive Streamlit UI
-Fast and lightweight SQLite database
-Secure API key handling
+## ✅ Features
+- Natural language to SQL query generation  
+- Interactive Streamlit-based user interface  
+- Fast and lightweight SQLite database integration  
+- Secure API key handling using `.env`  
+- Real-time query execution and result display  
+- Beginner-friendly and easily extensible architecture  
+
