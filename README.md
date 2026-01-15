@@ -4,13 +4,17 @@ An AI-powered application that allows users to query a database using natural la
 🚀 **Description**
 This application enables users to interact with a SQLite database by typing questions in plain English. The system leverages Google Gemini (gemini-3-flash-preview) to translate natural language into SQL queries, execute them on the database, and display the results instantly through an interactive Streamlit interface.
 
-**🛠️ Tools & Technologies Used**
-Frontend: Streamlit
-LLM Model: Gemini gemini-3-flash-preview
-API: Google Gemini API
-Database: SQLite3
-Backend Logic: Python
-Environment Management: .env for secure API key storage
+## 🛠️ Tools & Technologies Used
+
+| Component | Technology |
+|---------|-----------|
+| Frontend | Streamlit |
+| LLM Model | Gemini (gemini-3-flash-preview) |
+| API | Google Gemini API |
+| Database | SQLite3 |
+| Backend | Python |
+| Environment | .env |
+
 
 **⚙️ Workflow**
 User Input
